@@ -9,7 +9,7 @@ import java.net.Socket;
  */
 public class Client {
     
-    private static final String SERVER_IP = "127.1.1.1"; // Change to actual server IP
+    private static final String SERVER_IP = "127.0.0.1"; // Change to actual server IP
     private static final int SERVER_PORT = 8080;
     private static final String REQUESTED_FILE = "323232605.html";
     private static final String CONFIRMATION_MESSAGE = 
